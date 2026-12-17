@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confidentialité Carnéo</title>
+<style>
+/* VOICE document légal, calme et lisible
+   IDEA la fiche d'information d'un carnet de bord : conclusion d'abord, puis le détail
+   PICTURE le téléphone qui garde tout, avec les deux seules sorties possibles
+   COLOUR blanc, encre, bleu Carnéo #2F5BFF
+   TYPE police du système (aucune police téléchargée, donc aucune requête vers un tiers)
+   LAYOUT une colonne de lecture, le schéma sous le titre */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1117);--ink:light-dark(#0d111c,#eef1f6);--mute:light-dark(#5e6678,#a3abbc);--blue:#2f5bff;--soft:light-dark(#eef2ff,#1a2340);--line:light-dark(#e6e9ef,#262b36)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2{font-weight:800;letter-spacing:-.02em;line-height:1.1;margin:0}
+a{color:var(--blue)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:760px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,18px)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700}
+.brand i{width:40px;height:40px;border-radius:12px;background:var(--blue);display:grid;place-items:center}
+h1{font-size:clamp(32px,6vw,46px);margin:22px 0 12px;text-wrap:balance}
+.lead{font-size:19px;margin:0}
+.meta{color:var(--mute);font-size:14px;margin-top:10px}
+</style>
+<main class="wrap">
+  <div class="brand"><i><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15c.5-2.5 2-4 4-4l1.5-2.5c.5-.9 1.5-1.5 2.5-1.5h1.5c1.1 0 2 .6 2.5 1.5L17.5 11c1.5.4 2.5 1.8 2.5 4v2H4z" fill="#fff"/><circle cx="7.5" cy="17.5" r="1.8" fill="#fff"/><circle cx="16.5" cy="17.5" r="1.8" fill="#fff"/></svg></i>Carnéo</div>
+  <h1>Politique de confidentialité</h1>
+  <p class="lead">Carnéo ne collecte aucune donnée. Tout ce que tu enregistres dans l'appli reste sur ton téléphone : il n'y a ni compte, ni serveur, ni publicité, ni outil de mesure d'audience. Certaines fonctions utilisent Internet pour interroger des services publics ou afficher une carte (prix des carburants, bornes de recharge, recherche d'adresse, distance par la route, fond de carte, adresse lisible d'un lieu) : elles n'envoient que le strict nécessaire, sans identifiant, et sont toutes listées plus bas.</p>
+  <p class="meta">Dernière mise à jour : 17 décembre 2026</p>
+
+<style>
+.fig{margin:34px 0 8px;border:1px solid var(--line);border-radius:24px;padding:22px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:22px;align-items:center}
+.phone{background:var(--soft);border-radius:22px;padding:18px}
+.phone b{display:block;margin-bottom:10px}
+.phone ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.phone li{background:var(--bg);border-radius:12px;padding:8px 12px;font-size:15px}
+.out{display:grid;gap:12px}
+.out div{border-left:3px solid var(--blue);padding:4px 0 4px 14px}
+.out b{display:block}
+.out span{color:var(--mute);font-size:14.5px}
+@media(max-width:600px){.fig{grid-template-columns:minmax(0,1fr)}}
+</style>
+  <figure class="fig" aria-label="Où vont tes données">
+    <div class="phone">
+      <b>Sur ton téléphone uniquement</b>
+      <ul>
+        <li>Positions de stationnement (la place actuelle et les 5 précédentes) et trajets</li>
+        <li>Photos des emplacements, des factures, des papiers et des dégâts, et les images ou PDF que tu importes (factures, devis, convocations)</li>
+        <li>Dépenses, échéances, kilométrage</li>
+        <li>Nom et adresse Bluetooth de la voiture</li>
+        <li>Assurance, contrat, VIN, dossiers d'accident</li>
+        <li>Prénom et numéro du proche à prévenir, si tu en choisis un</li>
+        <li>Heures, motifs et notes des trajets, et les dépenses que tu y rattaches (péage, parking)</li>
+      </ul>
+    </div>
+    <div class="out">
+      <div><b>Sauvegarde Google</b><span>Seulement si elle est activée sur ton téléphone et dans Carnéo, gérée par Google avec ton compte.</span></div>
+      <div><b>Fichier d'export</b><span>Seulement quand tu le crées (sauvegarde, tableau CSV, ou PDF : note de frais d'un trajet, relevé kilométrique, dossier d'entretien). Il est fabriqué sur ton téléphone et ne va que là où tu choisis de l'enregistrer ou de l'envoyer.</span></div>
+      <div><b>Prix des carburants</b><span>Seulement quand tu ouvres cet écran : une position arrondie à environ 1 km et le carburant choisi, ou l'adresse que tu tapes.</span></div>
+      <div><b>Distance d'un trajet ajouté à la main</b><span>Seulement si tu touches « Estimer la distance par la route » : le départ et l'arrivée de ce trajet.</span></div>
+      <div><b>Adresses, bornes et cartes</b><span>Le texte d'une adresse que tu tapes, une zone arrondie à environ 1 km pour les bornes, la zone de carte affichée, et des coordonnées pour afficher une adresse lisible. Sans identifiant.</span></div>
+    </div>
+  </figure>
+
+<style>
+section{margin-top:34px}
+h2{font-size:23px;margin-bottom:10px}
+p{margin:0 0 12px}
+ul.l{margin:0 0 12px;padding-left:20px}
+ul.l li{margin-bottom:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mute)}
+.todo{background:#fff3cd;color:#664d03;border-radius:6px;padding:1px 6px}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+</style>
+  <section>
+    <h2>Qui édite Carnéo</h2>
+    <p>Carnéo est développée par Charbel Azar, développeur indépendant. Pour toute question sur cette politique : <a href="mailto:charbelazar.dev@gmail.com">charbelazar.dev@gmail.com</a>.</p>
+  </section>
+
+  <section>
+    <h2>Les données utilisées et pourquoi</h2>
+    <p>Ces informations sont créées et stockées dans la mémoire de ton téléphone, dans l'espace privé de l'application. Elles ne nous sont jamais transmises.</p>
+    <div class="scroll"><table>
+      <thead><tr><th>Donnée</th><th>À quoi elle sert</th></tr></thead>
+      <tbody>
+        <tr><td>Position précise</td><td>Enregistrer l'endroit où tu te gares et compter les kilomètres de tes trajets.</td></tr>
+        <tr><td>Position en arrière-plan</td><td>Faire la même chose quand l'appli est fermée, uniquement pendant que ton téléphone est connecté au Bluetooth de ta voiture.</td></tr>
+        <tr><td>Appareils Bluetooth appairés</td><td>Te laisser choisir celui de ta voiture, pour reconnaître le début et la fin d'un trajet.</td></tr>
+        <tr><td>Photos</td><td>Garder, à ta demande, une photo de ta place de stationnement, de tes factures, de tes papiers (carte grise, assurance, contrôle technique) ou des dégâts après un accident.</td></tr>
+        <tr><td>Protection de l'accès</td><td>Si tu l'actives (Réglages, Mes données), Carnéo demande l'empreinte, le visage ou le code de ton téléphone à l'ouverture. C'est Android qui vérifie : Carnéo ne voit ni n'enregistre ton empreinte, ton visage ou ton code. Quand elle est active, l'appli n'apparaît pas dans l'aperçu des applis récentes et les captures d'écran sont bloquées.</td></tr>
+        <tr><td>Lecture des tickets</td><td>Si tu touches « Scanner un ticket », le texte de la photo est lu sur ton téléphone (logiciel libre Tesseract, intégré à l'appli) pour pré-remplir la dépense. Rien n'est envoyé : ni la photo, ni le texte lu, et la lecture marche sans connexion. Le texte lu n'est pas conservé : seuls les champs que tu enregistres le sont, avec la photo jointe.</td></tr>
+        <tr><td>Infos du véhicule et de l'assurance</td><td>Afficher le numéro d'assistance, le contrat, le VIN et la pression des pneus dans la boîte à gants.</td></tr>
+        <tr><td>Dossiers d'accident</td><td>Garder l'heure, le lieu, les photos et les informations de l'autre conducteur que tu saisis.</td></tr>
+        <tr><td>Dépenses, échéances, kilométrage</td><td>Afficher tes coûts et te rappeler l'entretien.</td></tr>
+        <tr><td>Notifications</td><td>Te prévenir avant une échéance ou la fin d'un stationnement payant.</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section>
+    <h2>Les services utilisés par ton téléphone</h2>
+    <ul class="l">
+      <li><strong>Adresse des lieux.</strong> Pour afficher une adresse lisible (« rue de la Loge, Montpellier »), Carnéo utilise le service de géocodage intégré à Android. Selon ton téléphone, ce service peut interroger les serveurs de Google, qui reçoivent alors des coordonnées sans aucune autre information de Carnéo.</li>
+      <li><strong>Prix des carburants.</strong> Quand tu ouvres l'écran « Carburant moins cher », Carnéo interroge les données publiques du ministère de l'Économie (data.economie.gouv.fr) avec ta position arrondie à environ 1 km et le carburant choisi. Aucun identifiant n'est envoyé. La distance exacte jusqu'aux stations est calculée sur ton téléphone.</li>
+      <li><strong>Stations favorites.</strong> Si tu suis une station, Carnéo vérifie son prix deux fois par jour quand le téléphone a Internet : la requête contient la position de la station (arrondie à environ 1 km) et le carburant, rien sur toi. Le dernier prix connu reste sur ton téléphone.</li>
+      <li><strong>Bornes de recharge.</strong> Pour afficher les bornes autour d'un point, Carnéo interroge le fichier national des bornes de recharge, publié par Open Data Réseaux Énergies (odre.opendatasoft.com), avec une zone autour de ta position arrondie à environ 1 km. Aucun identifiant n'est envoyé.</li>
+      <li><strong>Recherche d'adresse.</strong> Quand tu tapes une adresse (prix autour d'une adresse, ou départ et arrivée d'un trajet ajouté à la main), le texte tapé est envoyé au service public de géocodage de l'IGN (data.geopf.fr) à partir de 3 lettres, pour te proposer des adresses. Rien d'autre n'est envoyé : ni ta position, ni un identifiant. Domicile, Travail et les lieux déjà utilisés sont proposés sans réseau. Les 5 derniers lieux choisis restent sur ton téléphone.</li>
+      <li><strong>Distance d'un trajet ajouté à la main.</strong> Quand tu ajoutes un trajet toi-même, Carnéo propose d'abord la distance de tes trajets déjà enregistrés entre les mêmes lieux, calculée sur ton téléphone, sans rien envoyer. Pour un trajet nouveau, et seulement si tu touches « Estimer la distance par la route », le départ et l'arrivée de ce trajet sont envoyés au service public de calcul d'itinéraire de l'IGN (data.geopf.fr) : leurs coordonnées si Carnéo les connaît (par exemple ton domicile, s'il est enregistré), sinon le texte que tu as tapé, pour trouver l'adresse. Rien d'autre n'est envoyé, et le résultat reste sur ton téléphone.</li>
+      <li><strong>Dépenses proposées (options désactivées par défaut).</strong> Si tu actives « Passages à la station », Carnéo envoie la position approximative de l'arrivée de chaque trajet au service public des prix des carburants (data.economie.gouv.fr), pour trouver la station la plus proche. Si tu actives « Péages », la détection se fait entièrement sur le téléphone, avec une liste des barrières de péage issue d'OpenStreetMap (© contributeurs OpenStreetMap, licence ODbL) : rien n'est envoyé. Les dépenses proposées restent sur le téléphone tant que tu ne les ajoutes pas.</li>
+      <li><strong>Journal du suivi.</strong> Pour comprendre un trajet qui ne s'arrête pas, Carnéo garde sur ton téléphone les 100 derniers événements du suivi : heure, connexion ou déconnexion Bluetooth avec le nom de l'appareil, début et fin de trajet, distance. Aucune position ni adresse. Il n'est pas inclus dans la sauvegarde Google et ne part que si tu le partages toi-même (Réglages > Suivi automatique > Journal du suivi).</li>
+      <li><strong>Android Auto.</strong> Si tu relies ton téléphone à la voiture avec Android Auto, Carnéo affiche sur l'écran de la voiture ta place de stationnement et les prix des carburants autour de toi. L'affichage passe par Android Auto (Google), comme pour toute appli compatible ; Carnéo n'envoie rien d'autre au constructeur de la voiture.</li>
+      <li><strong>Carte du stationnement.</strong> Le fond de carte est chargé depuis OpenFreeMap (données OpenStreetMap) ou, en secours, depuis le Plan IGN. Ces services reçoivent les demandes d'images de la zone affichée, comme pour n'importe quelle carte en ligne, mais aucun identifiant ni aucune donnée de Carnéo. Ta position s'affiche sur la carte sans être envoyée.</li>
+      <li><strong>Appels.</strong> Les boutons d'appel (112, assistance) ouvrent seulement le clavier de ton téléphone avec le numéro : c'est toi qui lances l'appel.</li>
+      <li><strong>Prévenir un proche.</strong> Ce bouton ouvre ton appli de SMS avec un message, ta position et un lien Google Maps, adressé au proche que tu as choisi. Rien ne part sans que tu appuies toi-même sur Envoyer ; le message passe ensuite par ton opérateur comme n'importe quel SMS.</li>
+      <li><strong>Lecture à voix haute.</strong> L'écran « Où suis-je ? » peut lire ton adresse et tes coordonnées avec le moteur de synthèse vocale de ton téléphone.</li>
+      <li><strong>Carnet d'entretien et relevé de frais kilométriques.</strong> Les PDF sont créés sur ton téléphone. Il ne part que si tu choisis de l'envoyer (mail, messagerie…).</li>
+      <li><strong>Itinéraire.</strong> Le bouton « Y aller » et les liens « Départ dans Maps » et « Arrivée dans Maps » d'un trajet ouvrent Google Maps ou ton appli de cartes. Cette appli applique alors sa propre politique de confidentialité.</li>
+      <li><strong>Sauvegarde.</strong> Si la sauvegarde Android est activée, Google sauvegarde le fichier de données de Carnéo avec ton compte Google, pour le restaurer sur un nouveau téléphone. Ce fichier contient tout ce que tu as saisi : voitures et immatriculations, trajets (adresses et coordonnées de départ et d'arrivée), places de stationnement, dépenses, échéances, lieux enregistrés et contact d'urgence. Carnéo n'a pas accès à cette sauvegarde : elle est gérée par Google selon les réglages de ton téléphone. Les photos et factures ne sont pas incluses : pense à garder les originaux de tes papiers. Tu peux la désactiver pour Carnéo seulement (Réglages, Sauvegarde, « Sauvegarde Google ») : rien n'est alors envoyé à Google, et la sauvegarde suivante, faite par Android sous 24 h environ, remplace la précédente par une sauvegarde vide. Tu peux aussi la désactiver pour tout le téléphone dans ses réglages. Lors d'un transfert direct d'un ancien téléphone vers un nouveau, les données et les photos sont copiées d'un appareil à l'autre.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Partage</h2>
+    <p>Carnéo ne vend, ne loue et ne partage aucune donnée. Le seul partage possible est celui que tu fais toi-même, en exportant un fichier de sauvegarde, un tableau CSV ou le fichier d'une voiture pour l'envoyer à un proche.</p>
+  </section>
+
+  <section>
+    <h2>Durée de conservation et suppression</h2>
+    <p>Les données restent sur ton téléphone tant que tu ne les supprimes pas. Tu peux effacer un trajet, une dépense, une échéance, une photo ou une voiture entière depuis l'appli. Désinstaller Carnéo efface toutes ses données du téléphone. Les copies que tu as exportées restent sous ta responsabilité.</p>
+  </section>
+
+  <section>
+    <h2>Tes droits</h2>
+    <p>Comme aucune donnée ne nous parvient (les demandes listées plus haut vont directement aux services concernés, sans passer par nous), nous ne détenons aucune information sur toi. Tu gardes un contrôle complet sur tes données, directement dans l'appli : consultation, modification, export et suppression. Tu peux retirer à tout moment les autorisations (position, Bluetooth, notifications) dans les réglages Android.</p>
+  </section>
+
+  <section>
+    <h2>Enfants</h2>
+    <p>Carnéo s'adresse aux conducteurs et n'est pas conçue pour les enfants.</p>
+  </section>
+
+  <section>
+    <h2>Modifications</h2>
+    <p>Si cette politique change, la nouvelle version sera publiée sur cette page avec sa date de mise à jour. Si une future version de Carnéo devait un jour envoyer des données hors du téléphone, tu en serais informé dans l'appli avant tout changement.</p>
+  </section>
+
+  <footer>Carnéo · Charbel Azar · Politique de confidentialité du 17 décembre 2026<br>Cette page est hébergée par GitHub Pages. Comme tout hébergeur, GitHub enregistre l'adresse IP des visiteurs de la page, pour la sécurité du service. Cela concerne uniquement cette page web, pas l'appli Carnéo. Aucun cookie ni outil de mesure n'y est ajouté.</footer>
+</main>
+</body>
+</html>
